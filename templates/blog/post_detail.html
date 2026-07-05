@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2>{{ post.title }}</h2><br>
+<h1>{{ post.content }}</h1><br>
+<p>{{ post.created_at  }}</p><br>
+
+<p>{{  post.created_by.get_full_name }}</p><br>
+
+<a href=" {% url 'post_list '%}">Postlar royxati</a>
+</body>
+</html>
